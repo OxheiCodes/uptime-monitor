@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Google",
+    "url": "https://www.google.com",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "GitHub",
+    "url": "https://github.com",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "Amazon",
+    "url": "https://www.amazon.com",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "Stack Overflow",
+    "url": "https://stackoverflow.com",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "Wikipedia",
+    "url": "https://www.wikipedia.org",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "Fake Site One",
+    "url": "https://notarealsiteexample12345.com",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  },
+  {
+    "name": "Fake Site Two",
+    "url": "https://fakeinternalservice987654.local",
+    "expected_status": 200,
+    "timeout": 10,
+    "slow_threshold_ms": 3000
+  }
+]
